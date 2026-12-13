@@ -31,7 +31,7 @@ circuit design, and automatic control systems.
 
 ### 🎓 M.Sc. Projects (Digital, FPGA, Analog & Control Design)
 
-- 🎮 **[Coin Rush — FPGA Arcade Game](https://github.com/matteotonini2003/coin-rush-fpga)**
+- 🎮 **[Coin Rush — FPGA Arcade Game]()**
 
   FPGA-based arcade game developed in Verilog for the Terasic DE2
   (Cyclone II). The system integrates VGA graphics at 640×480,
@@ -43,7 +43,7 @@ circuit design, and automatic control systems.
   The public repository includes screenshots and technical reports
   in English and Italian. Full RTL sources are not included.
 
-- 🔄 **[CORDIC VHDL FPGA Project](https://github.com/matteotonini2003/CORDIC-VHDL-FPGA)**
+- 🔄 **[CORDIC VHDL FPGA Project]()**
 
   Design and implementation of a fixed-point CORDIC algorithm
   for Cartesian-to-polar coordinate conversion using VHDL.
@@ -51,14 +51,14 @@ circuit design, and automatic control systems.
   ModelSim verification, Vivado implementation, and technical
   documentation.
 
-- 📡 **[DDFS VHDL FPGA Project](https://github.com/matteotonini2003/DDFS-VHDL-FPGA)**
+- 📡 **[DDFS VHDL FPGA Project]()**
 
   Design of a Direct Digital Frequency Synthesizer using VHDL,
   based on a phase accumulator and lookup table architecture.
   The project includes RTL implementation, testbench,
   functional simulation, and Vivado constraints.
 
-- 🔬 **[CMOS OTA Analog Design](https://github.com/matteotonini2003/CMOS-OTA-Analog-Design)**
+- 🔬 **[CMOS OTA Analog Design]()**
 
   Full-custom analog design of a p-type CMOS Operational
   Transconductance Amplifier in PSM025 technology.
@@ -79,17 +79,10 @@ circuit design, and automatic control systems.
   using MATLAB, Simulink, Embedded Coder, and the NXP S32K144EVB
   microcontroller.
 
-  *Status: Work in progress.*
 
 ---
 
 ### 🎓 B.Sc. Projects (Embedded, PCB & Software Design)
-
-- 🔋 **[Emergency Charger PCB — KiCad & SPICE](https://github.com/matteotonini2003/emergency-usb-charger-pcb)**
-
-  Design of an emergency USB charger based on an ATtiny85
-  microcontroller, including electronic circuit design,
-  SPICE simulation, and PCB development using KiCad.
 
 - 💡 **Smart LED Matrix — Intelligent Lighting System**
 
@@ -104,13 +97,13 @@ circuit design, and automatic control systems.
   transistor-based LED driving, sensor integration,
   power supply design, and reliability analysis (FMEA).
 
-- ⚙️ **[ATmega32 Assembly Projects](https://github.com/matteotonini2003/atmega32-assembly-labs)**
+- ⚙️ **[ATmega32 Assembly Projects]()**
 
   Low-level firmware development in AVR Assembly for the
   ATmega32 microcontroller, including timers, interrupts,
   GPIO configuration, PWM generation, and peripheral control.
 
-- 🎬 **[BookYourSeat — Multiplex Cinema Ticketing System](https://github.com/matteotonini2003/tcp-client-server-cinema)**
+- 🎬 **[BookYourSeat — Multiplex Cinema Ticketing System]()**
 
   Development of a multi-threaded client–server application
   for cinema ticket booking using C and TCP/IP sockets
