@@ -50,7 +50,7 @@ circuit design, and automatic control systems.
   ModelSim verification, Vivado implementation, and technical
   documentation.
 
-- 📡 **[DDFS VHDL FPGA Project]()**
+- 📡 **[DDFS VHDL FPGA Project]**
 
   Design of a Direct Digital Frequency Synthesizer using VHDL,
   based on a phase accumulator and lookup table architecture.
@@ -96,13 +96,13 @@ circuit design, and automatic control systems.
   transistor-based LED driving, sensor integration,
   power supply design, and reliability analysis (FMEA).
 
-- ⚙️ **[ATmega32 Assembly Projects]()**
+- ⚙️ **[ATmega32 Assembly Projects]**
 
   Low-level firmware development in AVR Assembly for the
   ATmega32 microcontroller, including timers, interrupts,
   GPIO configuration, PWM generation, and peripheral control.
 
-- 🎬 **[BookYourSeat — Multiplex Cinema Ticketing System]()**
+- 🎬 **[BookYourSeat — Multiplex Cinema Ticketing System]**
 
   Development of a multi-threaded client–server application
   for cinema ticket booking using C and TCP/IP sockets
