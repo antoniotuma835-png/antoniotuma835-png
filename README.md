@@ -19,7 +19,6 @@ circuit design, and automatic control systems.
 - Embedded Systems & Firmware
 - Automatic Control Systems
 - Model-Based Design
-- Wireless & IoT Devices
 - RF & Microwave Engineering
 - Power Electronics
 - Networking & Distributed Systems
