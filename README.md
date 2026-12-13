@@ -30,7 +30,7 @@ circuit design, and automatic control systems.
 
 ### 🎓 M.Sc. Projects (Digital, FPGA, Analog & Control Design)
 
-- 🎮 **[Coin Rush — FPGA Arcade Game]()**
+- 🎮 **[Coin Rush — FPGA Arcade Game](https://github.com/matteotonini2003/coin-rush-fpga.git)**
 
   FPGA-based arcade game developed in Verilog for the Terasic DE2
   (Cyclone II). The system integrates VGA graphics at 640×480,
@@ -42,7 +42,7 @@ circuit design, and automatic control systems.
   The public repository includes screenshots and technical reports
   in English and Italian. Full RTL sources are not included.
 
-- 🔄 **[CORDIC VHDL FPGA Project]()**
+- 🔄 **[CORDIC VHDL FPGA Project](https://github.com/matteotonini2003/CORDIC-VHDL-FPGA.git)**
 
   Design and implementation of a fixed-point CORDIC algorithm
   for Cartesian-to-polar coordinate conversion using VHDL.
@@ -57,7 +57,7 @@ circuit design, and automatic control systems.
   The project includes RTL implementation, testbench,
   functional simulation, and Vivado constraints.
 
-- 🔬 **[CMOS OTA Analog Design]()**
+- 🔬 **[CMOS OTA Analog Design](https://github.com/matteotonini2003/CMOS-OTA-Analog-Design.git)**
 
   Full-custom analog design of a p-type CMOS Operational
   Transconductance Amplifier in PSM025 technology.
