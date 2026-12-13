@@ -4,7 +4,7 @@
 ## 👨‍💻 About Me
 
 Electronic Engineering student with a strong passion for
-**Embedded Systems, Integrated Circuits, and Hardware Design**.
+**Embedded Systems, Integrated Circuits, and Hardware-Software Design**.
 
 I enjoy building hardware–software systems, from low-level
 embedded programming and PCB design to digital RTL design,
@@ -13,6 +13,7 @@ FPGA implementation, and analog CMOS circuit design.
 ## 🔬 Technical Interests
 
 - Embedded Systems & IoT
+- Software Design & Development
 - Analog and Digital Integrated Circuits
 - FPGA & RTL Design
 - Hardware and PCB Design
