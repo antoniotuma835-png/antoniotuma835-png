@@ -158,8 +158,7 @@ frequency response, DRC, LVS.
 **Software Design & Development:**
 C, C++, Python, AVR Assembly, modular programming,
 multithreading, concurrent programming,
-TCP/IP socket programming, client–server architectures,
-GUI development, GTK, Glade.
+TCP/IP socket programming, client–server architectures, Glade.
 
 **Embedded Systems:**
 ATmega32, ATtiny85, NXP S32K144,
@@ -205,7 +204,6 @@ Linux, Windows.
 ![VHDL](https://img.shields.io/badge/VHDL-543D7C?style=for-the-badge)
 ![Verilog](https://img.shields.io/badge/Verilog-8B0000?style=for-the-badge)
 ![Glade](https://img.shields.io/badge/Glade-4A86CF?style=for-the-badge)
-![GTK](https://img.shields.io/badge/GTK-7FE719?style=for-the-badge&logo=gtk&logoColor=black)
 
 ### Electronic Design & EDA
 
@@ -230,8 +228,6 @@ Linux, Windows.
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ### Development & Documentation
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white)
